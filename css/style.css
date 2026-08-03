@@ -1,0 +1,304 @@
+
+:root {
+    --light-green: #d5edeb;
+    --green: #63dbd0;
+    --brown: #403632;
+    --light-grey: #eee;
+    --white: #fff;
+    --oswald-font: 'Oswald', sans-serif;
+}
+
+
+
+body{
+ background-color: white;
+ margin:0px;
+}
+
+
+/*loading
+*/
+#loading{
+  background-color: var(--light-grey);
+  position: fixed;
+  z-index: 9999;
+  inset: 0;
+  display: grid;
+  place-items: center;
+}
+#loading-screen{
+  background-color: var(--light-green);
+  position:fixed;
+  inset: 0;
+  z-index: 9998;
+  translate: 0 100vh;
+}
+#loading p {
+  font-size: 2rem;
+  font-family: var(--oswald-font);
+}
+
+
+/*ヘッダー*/
+header{
+  
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  nav{
+    ul{
+      display: flex;
+      align-items: center;
+      gap: 40px;
+      list-style: none;
+      
+      }
+  }
+}
+
+
+.home img{
+  width: 70px; 
+  object-fit: cover;
+}
+.fossil img{
+  width: 70px;
+  object-fit: cover;
+}
+.ivent img{
+  width: 80px;
+  object-fit: cover;
+}
+.call img{
+  width: 90px;
+  object-fit: cover;
+}
+       
+/*ヒーローセクション*/
+.hero{
+  height:110vh;
+  position: relative;
+
+  
+}
+.hero::after{
+  content:'';
+  width: max;
+  background:url('../img/VS.png') no-repeat center/cover;
+  position: absolute;
+  inset: 0;
+  
+  
+}
+.hero .title{
+  position:absolute ;
+  z-index: 2;
+  width: 100%;
+  font-size: max(12vw, 3rem);
+  color: rgb(128, 62, 0);
+   text-shadow: 
+     2px  0px black,
+    -2px  0px black,
+     0px  2px black,
+     0px -2px black;
+   text-align: center;
+   margin-bottom: 60px;
+}
+ 
+
+.concept{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  justify-content:center;
+  text-align: center;
+
+}
+.gallery{
+  background-color:burlywood;
+}
+
+.head{
+  text-align: center;
+  size: 140%;
+}
+
+
+.card{
+  text-align:center;
+  transition: transform 0.3s ease;
+  
+}
+
+.card img{
+  width:480px;
+  display:block;
+  margin:0 auto;
+  border-radius:8px;
+}
+
+
+
+
+footer{
+  color: #fff;
+  background-color: #8B7452;
+  padding: 40px 20px 20px;
+  display: grid;
+  justify-items: center;
+  gap: 40px;
+  
+     
+    }
+  
+  ul{
+    display: flex;
+    gap: 40px;
+    a{
+      font-size: 13px;
+    }
+  }
+  .copyright{
+    font-size: 12px;
+  }
+
+
+
+
+.foot{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.foot img{
+  width: 150px;
+}
+
+
+/*展示について*/
+.exhibition{
+  text-align: center;
+  background-color: burlywood;
+}
+#dino{
+  display: grid;
+  gap: 30px;
+  grid-template-columns: repeat(auto-fit, minmax(300px,1fr));
+  max-width: 1020px;
+  margin: auto;
+  padding: 30px;
+}
+.ex img{
+  width: 100%;
+  aspect-ratio: 7/4;
+  object-fit: cover;
+}
+h1{
+  margin: 35px 0;
+  font-size: 50px;
+}
+h2{
+  margin-top: 8px;
+}
+
+/*イベント詳細*/
+
+.ivent-all{
+  background-color: burlywood;
+  
+}
+.ivent1{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+  gap: 150px;
+}
+.ivent1-image{
+  position: relative;
+   cursor: pointer;
+  transition: transform 0.3s ease;
+
+}
+.ivent1-text{
+  font-size: 25px;
+  color: white;
+}
+
+.zoomable-image{
+  width: 500px;
+  cursor: pointer;
+  transition: transform .3s ease;
+}
+
+.zoomed{
+  transform: scale(1.5);
+  box-shadow: 0 10px 30px rgba(0,0,0,.4);
+}
+
+
+
+/*お問い合わせ*/
+
+
+.lower-main{
+  padding: 80px 0 100px;
+  background-color: #f3f1ee;
+}
+.lower-heading-group{
+  text-align: center;
+  display: grid;
+  justify-items: center;
+  gap: 20px;
+  margin: 0 0 40px;
+  h2{
+    font-size: 40px;
+    font-weight: 700;
+  }
+}
+
+.form-box{
+  max-width: 640px;
+  margin: 0 auto;
+  border-radius: 20px;
+  padding: 60px;
+  background-color: #fff;
+  box-shadow: 0px 24px 40px black;
+}
+
+.form-item{
+  display: grid;
+  gap: 10px;
+  label{
+    font-size: 14px;
+  }
+  +.form-item{
+    margin-top: 30px;
+  }
+input,
+textarea{
+  border: 1px solid #aaa;
+  padding: 0.8em 0.5em;
+  &::placeholder{
+    color: #aaa;
+  }
+}
+textarea{
+  resize:none;
+}
+button{
+  font-size: 16px;
+  display: inline-block;
+  color: #fff;
+  background-color: #6A9631;
+  border:none ;
+  padding: 1em 2em;
+  border-radius: 8px;
+  &:hover{
+    background-color: #816d2b;
+  }
+}
+}
+
